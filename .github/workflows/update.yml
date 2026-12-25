@@ -1,4 +1,4 @@
-name: Update merged pull requests
+name: Update contributions
 
 on:
   workflow_dispatch:
@@ -15,10 +15,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Commit if something changed
         run: |
-          git diff --quiet -- README.md && exit 0
+          git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update merged pull requests"
+          git commit -am "Update contributions"
           git push

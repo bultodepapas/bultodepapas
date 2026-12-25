@@ -1,6 +1,6 @@
 <a href="https://bultodepapas.github.io/OpenRCsimulator/"><img src="assets/hero.webp" alt="Giuseppe Rojas. I put AI and automation to work inside real operations, and build the software and hardware around it. Background: a frame from OpenRC Simulator." width="100%"></a>
 
-**AI solutions architect and delivery lead** in Bogotá, working remotely across the Americas. I have 15 years of running technology, teams and P&L. Most recently I cut a client's monthly financial close **from 40 hours to 8** with n8n automation.
+**AI solutions architect and delivery lead** in Bogotá, working remotely across the Americas. I have 15 years of running technology, teams and P&L. Most recently I cut a client's monthly financial close **from 40 hours to 8** with n8n automation. I also contribute code to [VoiceStudio](https://github.com/debpalash/VoiceStudio) and [EdgeTX](https://github.com/EdgeTX/edgetx).
 
 [LinkedIn](https://www.linkedin.com/in/giusepperojas) · [Open-source record](https://bultodepapas.github.io/My-open-source-contributions/) · [YouTube](https://www.youtube.com/@giuseperojas) · [MakerWorld](https://makerworld.com/en/@bultodepapas)
 
@@ -10,6 +10,34 @@
 <a href="#software"><img src="assets/nav-software.webp" alt="Software: simulation and desktop tools" width="49%"></a>
 <a href="#hardware"><img src="assets/nav-hardware.webp" alt="Hardware: aircraft, electronics, 3D printing" width="49%"></a>
 </p>
+
+## Open-source contributions
+
+<!-- contributions:start -->
+8 of my pull requests are merged into projects that other people run.
+
+<a href="https://github.com/debpalash/VoiceStudio"><img src="assets/oss-voicestudio.webp" alt="VoiceStudio, a local AI voice studio" width="100%"></a>
+
+**[VoiceStudio](https://github.com/debpalash/VoiceStudio)** · 135k stars · 3 merged. A local, open-source alternative to ElevenLabs.
+
+- [Replaced permanent admin keys with scoped sessions](https://github.com/debpalash/VoiceStudio/pull/1528)
+- [Stopped audio-duration checks from hanging forever](https://github.com/debpalash/VoiceStudio/pull/1162)
+- [Stopped broken EPUB files from producing garbage text](https://github.com/debpalash/VoiceStudio/pull/1161)
+
+<a href="https://github.com/EdgeTX/edgetx"><img src="assets/oss-edgetx.webp" alt="EdgeTX, firmware for RC transmitters" width="100%"></a>
+
+**[EdgeTX](https://github.com/EdgeTX/edgetx)** · 2.5k stars · 5 merged. The open-source firmware that runs on RC transmitters.
+
+- [Added a widget that shows the trainer link status](https://github.com/EdgeTX/edgetx-sdcard/pull/285)
+- [Let Lua scripts read whether the touchscreen is active](https://github.com/EdgeTX/edgetx/pull/7647)
+- [Fixed equality between floats and integers in Lua](https://github.com/EdgeTX/edgetx/pull/7611)
+- [Listed my Recovery QR widget, which finds a lost model by GPS](https://github.com/EdgeTX/lua-scripts/pull/64)
+- [Made simulator number parsing independent of system language](https://github.com/EdgeTX/edgetx/pull/7613)
+
+In review: [One automation harness for testing the simulator's interface](https://github.com/EdgeTX/edgetx/pull/7668); [Correct units for Betaflight pitch and roll sensors](https://github.com/EdgeTX/edgetx/pull/7612).
+
+[See every pull request, including the ones that were closed](https://bultodepapas.github.io/My-open-source-contributions/)
+<!-- contributions:end -->
 
 ## AI and automation
 
@@ -57,20 +85,6 @@ A smart dog collar prototype with GPS, LEDs and its own Wi-Fi portal. It needs n
 <a href="https://github.com/bultodepapas/Airboat-3dprinted"><img src="assets/airboat.webp" alt="The purple 3D-printed airboat with its nitro engine, floating at the edge of a lake" width="100%"></a>
 
 **[Nitro airboat](https://github.com/bultodepapas/Airboat-3dprinted).** A 3D-printed RC boat with a nitro engine, designed from scratch, built and tested on water. [Watch the build](https://www.youtube.com/watch?v=1c26_-3BvKA).
-
-## Merged into other people's projects
-
-<!-- merged:start -->
-8 pull requests merged across 4 repositories, including EdgeTX, the open-source firmware for RC transmitters. The latest:
-
-- [Let Lua scripts read whether the touchscreen is active](https://github.com/EdgeTX/edgetx/pull/7647) · EdgeTX/edgetx
-- [Added a widget that shows the trainer link status](https://github.com/EdgeTX/edgetx-sdcard/pull/285) · EdgeTX/edgetx-sdcard
-- [Fixed equality between floats and integers in Lua](https://github.com/EdgeTX/edgetx/pull/7611) · EdgeTX/edgetx
-- [Replaced permanent admin keys with scoped sessions](https://github.com/debpalash/VoiceStudio/pull/1528) · debpalash/VoiceStudio
-- [Made simulator number parsing independent of system language](https://github.com/EdgeTX/edgetx/pull/7613) · EdgeTX/edgetx
-
-[See the full record, including what was closed](https://bultodepapas.github.io/My-open-source-contributions/)
-<!-- merged:end -->
 
 ## Background
 
