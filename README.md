@@ -14,19 +14,21 @@
 ## Open-source contributions
 
 <!-- contributions:start -->
-8 of my pull requests are merged into projects that other people run.
+10 of my pull requests are merged into projects that other people run.
 
 <a href="https://github.com/debpalash/VoiceStudio"><img src="assets/oss-voicestudio.webp" alt="VoiceStudio, a local AI voice studio" width="100%"></a>
 
-**[VoiceStudio](https://github.com/debpalash/VoiceStudio)** · 135k stars · 3 merged. A local, open-source alternative to ElevenLabs.
+**[VoiceStudio](https://github.com/debpalash/VoiceStudio)** · 137k stars · 5 merged. A local, open-source alternative to ElevenLabs.
 
 - [Replaced permanent admin keys with scoped sessions](https://github.com/debpalash/VoiceStudio/pull/1528)
+- [fix(dubbing): let users recover an unavailable clip selection](https://github.com/debpalash/VoiceStudio/pull/5055)
 - [Stopped audio-duration checks from hanging forever](https://github.com/debpalash/VoiceStudio/pull/1162)
 - [Stopped broken EPUB files from producing garbage text](https://github.com/debpalash/VoiceStudio/pull/1161)
+- [fix(macos): reject invalid verification targets and detach mounted images](https://github.com/debpalash/VoiceStudio/pull/5057)
 
 <a href="https://github.com/EdgeTX/edgetx"><img src="assets/oss-edgetx.webp" alt="EdgeTX, firmware for RC transmitters" width="100%"></a>
 
-**[EdgeTX](https://github.com/EdgeTX/edgetx)** · 2.5k stars · 5 merged. The open-source firmware that runs on RC transmitters.
+**[EdgeTX](https://github.com/EdgeTX/edgetx)** · 2.6k stars · 5 merged. The open-source firmware that runs on RC transmitters.
 
 - [Added a widget that shows the trainer link status](https://github.com/EdgeTX/edgetx-sdcard/pull/285)
 - [Let Lua scripts read whether the touchscreen is active](https://github.com/EdgeTX/edgetx/pull/7647)
